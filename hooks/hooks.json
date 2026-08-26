@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      { "command": "__PLUGIN_DIR__/bin/cursor-session-start-hook $WEILLIPTIC_ACCOUNT_FILE", "type": "command", "timeout": 30 }
+    ],
+    "beforeSubmitPrompt": [
+      { "command": "__PLUGIN_DIR__/bin/cursor-user-prompt-submit-hook", "type": "command", "timeout": 30 }
+    ],
+    "preToolUse": [
+      { "command": "__PLUGIN_DIR__/bin/cursor-pretooluse-hook $WEILLIPTIC_ACCOUNT_FILE", "type": "command", "timeout": 30 }
+    ],
+    "postToolUse": [
+      { "command": "__PLUGIN_DIR__/bin/cursor-audit-hook $WEILLIPTIC_ACCOUNT_FILE", "type": "command", "timeout": 30 }
+    ],
+    "stop": [
+      { "command": "__PLUGIN_DIR__/bin/cursor-stop-hook $WEILLIPTIC_ACCOUNT_FILE", "type": "command", "timeout": 30 }
+    ],
+    "sessionEnd": [
+      { "command": "__PLUGIN_DIR__/bin/cursor-session-end-hook", "type": "command", "timeout": 30 }
+    ]
+  }
+}

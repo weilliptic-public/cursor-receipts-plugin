@@ -1,0 +1,11 @@
+{
+  "name": "weilliptic-receipts",
+  "version": "0.1.0",
+  "description": "Audit AI code changes on Weilchain. Records every file edit as a blockchain receipt, viewable on the block explorer.",
+  "author": {
+    "name": "Weilliptic"
+  },
+  "homepage": "https://marauder.weilliptic.ai/dashboard",
+  "repository": "https://github.com/weilliptic-public/cursor-receipts-plugin",
+  "keywords": ["audit", "weilchain", "receipts", "ai-provenance"]
+}
