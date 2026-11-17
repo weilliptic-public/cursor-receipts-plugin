@@ -1,6 +1,6 @@
 # Weilliptic Receipts — Cursor Plugin
 
-AI code provenance on [WeilChain](https://marauder.weilliptic.ai/dashboard). Every AI-generated code change is cryptographically receipted and persisted on-chain for audit, compliance, and knowledge reuse.
+AI code provenance on [WeilChain](https://console.weilliptic.ai/dashboard). Every AI-generated code change is cryptographically receipted and persisted on-chain for audit, compliance, and knowledge reuse.
 
 ## Install
 
@@ -40,7 +40,7 @@ Every time you use Cursor's **Agent mode** (not Ask/Chat — that's read-only an
 
 ## Viewing Receipts
 
-Open the [Weilliptic block explorer](https://marauder.weilliptic.ai/dashboard) or the [Codensics](https://codensics.weilliptic.ai) dashboard to view receipted changes and token usage.
+Open the [Weilliptic block explorer](https://console.weilliptic.ai/dashboard) or the [Codensics](https://codensics.weilliptic.ai) dashboard to view receipted changes and token usage.
 
 ## Hooks
 
